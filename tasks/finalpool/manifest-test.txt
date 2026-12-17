@@ -1,0 +1,2 @@
+fan-dev fan coupon-manager
+fan-dev fan price-tracker
